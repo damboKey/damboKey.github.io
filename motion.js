@@ -452,17 +452,10 @@
       if (view === 0) {
         point = point.map((v, i) => v + (target[i] - v) * 0.12);
         lake(time, point[0], point[1]);
-      } else if (view === 1) {
-        c = grid;
-        c.setTransform(0.75, 0, 0, 0.75, 0, 0);
-        quad(time + 0.42);
-      } else if (view === 3) {
-        c = orbit;
-        c.setTransform(1, 0, 0, 1, 0, 0);
-        orbital(time);
       }
     }
-    if (!document.documentElement.classList.contains("calm") && view !== 2)
+    // The multi-view and picture-in-picture panes show photos, so only the hero animates.
+    if (!document.documentElement.classList.contains("calm") && view === 0)
       runId = requestAnimationFrame(frame);
   }
   function show(next, force = false) {

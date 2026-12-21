@@ -1,0 +1,120 @@
+body {
+  background:
+    radial-gradient(ellipse 590px 600px at 76% 230px, #241651, transparent),
+    var(--paper);
+}
+.wrap {
+  max-width: 1160px;
+}
+header {
+  justify-content: space-between;
+}
+.reading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(28%, 305px);
+  gap: 9%;
+  padding: 60px 0 84px;
+}
+.reading h1 {
+  font-size: clamp(64px, 6vw, 92px);
+  margin: 32px 0;
+}
+.reading h1 em {
+  display: block;
+}
+.reading h2 {
+  font-size: clamp(26px, 2.2vw, 34px);
+  margin: 48px 0 16px;
+  letter-spacing: -0.041em;
+  line-height: 1.13;
+}
+.reading p,
+.reading ol {
+  font-size: clamp(17px, 1.35vw, 20px);
+  color: #dbd8ec;
+  line-height: 1.64;
+  margin: 0 0 16px;
+}
+.reading .lead {
+  font-size: clamp(19px, 1.7vw, 23px);
+  line-height: 1.5;
+}
+.reading .eyeline span {
+  margin-inline: 5px;
+  opacity: 0.65;
+}
+.reading ol {
+  padding-left: 1.3em;
+}
+.reading li {
+  padding-left: 8px;
+  margin-bottom: 13px;
+}
+.reading li::marker {
+  font-weight: 650;
+  color: var(--purple);
+}
+.reading strong {
+  color: #fff;
+  font-weight: 600;
+}
+.reading .tip {
+  padding: 3px 0 3px 21px;
+  border-left: 2px solid #c398f4;
+  color: #ddccff;
+  margin-top: 26px;
+}
+.reading a:not(.cta) {
+  color: var(--purple);
+  text-decoration: underline;
+  text-decoration-color: #bfabef80;
+  text-underline-offset: 4px;
+}
+.reading figure {
+  margin: 0;
+  position: sticky;
+  top: 45px;
+  align-self: start;
+  text-align: center;
+}
+.reading figure img {
+  width: 100%;
+  max-width: 39svh;
+  height: auto;
+  border-radius: 20px;
+  box-shadow:
+    0 0 0 1px #cabdff40,
+    0 20px 90px #5c369932;
+}
+.morehelp {
+  margin-top: 48px;
+  border-top: 1px solid var(--line);
+}
+.morehelp .cta {
+  margin: 8px 0 24px;
+}
+footer {
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 740px) {
+  .reading {
+    display: block;
+    padding: 36px 0;
+  }
+  .reading figure {
+    display: none;
+  }
+  .reading h1 {
+    font-size: clamp(44px, 11vw, 69px);
+  }
+  .reading h2 {
+    margin-top: 36px;
+  }
+  header.wrap .cta {
+    font-size: 14px;
+    padding: 9px 14px;
+  }
+  header.wrap {
+    gap: 6px;
+  }
+}

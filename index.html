@@ -1,11 +1,1830 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TipTv</title><link rel="stylesheet" href="style.css"></head><body>
-<nav><a href="index.html">TipTv</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
-<h1>TipTv</h1>
-<p>A player for your own IPTV playlists (M3U and Xtream Codes) with a TV guide, on iPhone, iPad, Mac and Apple TV. TipTv does not include or sell any channels.</p>
-<h2>Support</h2>
-<p>Questions or problems: email <a href="mailto:ig0r@outlook.com">ig0r@outlook.com</a>.</p>
-<h2>Legal</h2>
-<ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li></ul>
-<footer>© 2026 TipTv</footer></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta
+      name="robots"
+      content="index,follow,max-image-preview:large,max-snippet:-1"
+    />
+    <meta name="application-name" content="TipTv" />
+    <meta property="og:site_name" content="TipTv" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="theme-color" content="#050616" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>TipTv: IPTV Player for iPhone, iPad, Mac and Apple TV</title>
+    <meta
+      name="description"
+      content="TipTv is an IPTV player for iPhone, iPad, Mac and Apple TV in 16 languages. Add M3U or Xtream Codes. Get four-channel multi-view and provider catch-up with Pro."
+    />
+    <link rel="canonical" href="https://tiptv.pro/" />
+    <link rel="icon" href="icon.png" />
+    <meta
+      property="og:title"
+      content="TipTv: IPTV Player for iPhone, iPad, Mac and Apple TV"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tiptv.pro/" />
+    <meta
+      property="og:description"
+      content="TipTv is an IPTV player for iPhone, iPad, Mac and Apple TV in 16 languages. Add M3U or Xtream Codes. Get four-channel multi-view and provider catch-up with Pro."
+    />
+    <meta property="og:image" content="https://tiptv.pro/social.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="TipTv IPTV player for Apple devices. A glowing cinema screen above a mountain lake."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="preload"
+      href="geist.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin=""
+    />
+    <link
+      rel="preload"
+      href="instrument.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin=""
+    />
+    <link
+      rel="preload"
+      href="cinema.webp"
+      as="image"
+      type="image/webp"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="components.css" />
+    <link rel="stylesheet" href="main.css" />
+    <script type="application/ld+json">
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "@id": "https://tiptv.pro/#website",
+          "url": "https://tiptv.pro/",
+          "name": "TipTv",
+          "inLanguage": "en"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": "https://tiptv.pro/#webpage",
+          "url": "https://tiptv.pro/",
+          "name": "TipTv: IPTV Player for iPhone, iPad, Mac and Apple TV",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://tiptv.pro/#website"
+          },
+          "mainEntity": {
+            "@id": "https://tiptv.pro/#app"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://tiptv.pro/social.jpg",
+            "width": 1200,
+            "height": 630
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "name": "TipTv: IPTV Player",
+          "operatingSystem": ["iOS 18+", "iPadOS 18+", "macOS 15+", "tvOS 18+"],
+          "applicationCategory": "EntertainmentApplication",
+          "url": "https://tiptv.pro/",
+          "image": "https://tiptv.pro/icon.png",
+          "description": "TipTv plays M3U and Xtream Codes playlists from your TV provider on iPhone, iPad, Mac and Apple TV. It includes a TV guide and reminders. Pro adds multi-view, Picture in Picture and provider catch-up. No channels or TV service are included.",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Free",
+              "price": "0",
+              "priceCurrency": "USD",
+              "url": "https://tiptv.pro/#pro"
+            },
+            {
+              "@type": "Offer",
+              "name": "TipTv Pro Monthly",
+              "price": "2.99",
+              "priceCurrency": "USD",
+              "url": "https://tiptv.pro/#pro"
+            },
+            {
+              "@type": "Offer",
+              "name": "TipTv Pro Yearly",
+              "price": "19.99",
+              "priceCurrency": "USD",
+              "url": "https://tiptv.pro/#pro"
+            },
+            {
+              "@type": "Offer",
+              "name": "TipTv Pro Lifetime",
+              "price": "49.99",
+              "priceCurrency": "USD",
+              "url": "https://tiptv.pro/#pro"
+            }
+          ],
+          "inLanguage": [
+            "en",
+            "ar",
+            "zh-Hans",
+            "zh-Hant",
+            "nl",
+            "fr",
+            "de",
+            "he",
+            "it",
+            "ja",
+            "ko",
+            "pl",
+            "pt-BR",
+            "ru",
+            "es",
+            "tr"
+          ],
+          "featureList": [
+            "M3U, M3U8 and Xtream Codes",
+            "XMLTV program guide and reminders",
+            "Profiles with favorites and recently watched channels",
+            "16 interface languages",
+            "Pro multi-view for up to four live streams",
+            "Pro catch-up from provider archives",
+            "Pro Picture in Picture",
+            "Pro movie and episode resume for Xtream",
+            "Pro iCloud sync"
+          ],
+          "@id": "https://tiptv.pro/#app",
+          "alternateName": "TipTv",
+          "screenshot": [
+            "https://tiptv.pro/1.webp",
+            "https://tiptv.pro/2.webp",
+            "https://tiptv.pro/3.webp",
+            "https://tiptv.pro/4.webp",
+            "https://tiptv.pro/5.webp"
+          ],
+          "mainEntityOfPage": {
+            "@id": "https://tiptv.pro/#webpage"
+          },
+          "softwareHelp": {
+            "@id": "https://tiptv.pro/playlist-setup.html#article"
+          },
+          "applicationSubCategory": "IPTV player"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does TipTv include channels?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "TipTv is a player only. It doesn't include any channels, streams or playlists. Use it with content you have the right to watch. You can explore the controls with public test streams in demo mode."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are M3U and Xtream Codes?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An M3U link points to a list of streams. Xtream Codes lets you sign in with the server address and credentials from your TV provider. TipTv accepts either format."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I watch programs that aired earlier?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, with TipTv Pro and a provider that offers catch-up. Choose an earlier program in the guide or restart the current one. The recordings stay with your provider, who sets the archive window for each channel."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I watch multiple channels on one screen?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "With Pro, open Multi-view and add up to four channels. Select a tile to hear its sound. You can replace a channel or open it full screen. Your plan with your TV provider must allow enough simultaneous streams."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I return to what I was watching?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Each profile keeps its own recently watched channels. On iPhone, iPad and Mac you can jump back to your last channel. TipTv Pro also remembers where you paused a movie or episode from an Xtream account on that device."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which languages does TipTv support?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The TipTv interface is available in English, Arabic, Chinese (Simplified), Chinese (Traditional), Dutch, French, German, Hebrew, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish and Turkish. You can choose a different language from the one your device uses."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which devices can I use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "TipTv runs on iPhone with iOS 18 or later, iPad with iPadOS 18 or later, Mac with macOS 15 or later and Apple TV with tvOS 18 or later."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does one Pro purchase cover all my devices?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Use the same Apple ID on all four devices. If Pro is missing, open the TipTv Pro screen and choose Restore Purchases."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I cancel my subscription?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "On iPhone or iPad, open Settings, tap your name, choose Subscriptions, then TipTv and Cancel Subscription."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why won’t my playlist load?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Check your internet connection and re-enter the playlist link or login exactly as supplied. Ask your provider to confirm that your access is active."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why is my TV guide empty?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Add the XMLTV guide link from your provider in Settings. Check that the guide matches your playlist."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where does TipTv store my data?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "TipTv needs no app account and has no analytics of its own. Your settings stay on your device unless you enable iCloud sync. Passwords in playlist addresses go into the system Keychain. The free iPhone and iPad app uses AdMob outside kids profiles."
+              }
+            }
+          ],
+          "@id": "https://tiptv.pro/#faq",
+          "isPartOf": {
+            "@id": "https://tiptv.pro/#webpage"
+          }
+        }
+      ]
+    </script>
+    <script defer="" src="motion.js"></script>
+    <script defer="" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#features">Skip to features</a>
+    <div id="bar">
+      <header class="wrap">
+        <a class="brand" href="#home"
+          ><img width="44" height="44" src="icon.png" alt="" />TipTv</a
+        >
+        <nav id="links" aria-label="Main navigation">
+          <a href="#features">Features</a><a href="#languages">Languages</a
+          ><a href="#setup">How it works</a><a href="#pro">Pricing</a
+          ><a href="#faq">FAQ</a><a href="#support">Support</a>
+        </nav>
+        <button class="cta" data-get="">Get TipTv</button
+        ><button
+          id="menu"
+          aria-label="Menu"
+          aria-controls="links"
+          aria-expanded="false"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-menu"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M4 5h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 19h16"></path>
+          </svg>
+        </button>
+      </header>
+    </div>
+    <main>
+      <div id="story">
+        <div class="world" aria-hidden="true">
+          <div class="art">
+            <img
+              src="cinema.webp"
+              width="1672"
+              height="941"
+              fetchpriority="high"
+              alt=""
+            /><canvas id="illumination"></canvas>
+          </div>
+        </div>
+        <div class="lines">
+          <section id="home" aria-labelledby="welcome">
+            <div class="wrap intro">
+              <div class="eyeline">IPTV player for Apple devices</div>
+              <h1 id="welcome">Your TV,<br /><em>your way.</em></h1>
+              <p>
+                Use your M3U or Xtream playlist on iPhone, iPad, Mac and Apple
+                TV. Catch up on missed shows or watch four channels at once with
+                TipTv Pro.
+              </p>
+              <a class="cta" href="#pro">Explore TipTv Pro</a>
+              <div class="trial">Coming soon · 14 days free on yearly Pro</div>
+            </div>
+            <div class="wrap edge">
+              <a href="#features" class="explore"
+                ><span aria-hidden="true"></span>Explore the features</a
+              ><button
+                id="motion"
+                aria-label="Pause animation"
+                title="Pause animation"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-pause"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="14" y="3" width="5" height="18" rx="1"></rect>
+                  <rect x="5" y="3" width="5" height="18" rx="1"></rect>
+                </svg>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-play"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+          </section>
+          <div class="wrap steps">
+            <section class="chapter" id="features">
+              <div class="chapterText">
+                <div class="eyeline">Multi-view · TipTv Pro</div>
+                <h2>Four channels.<br /><em>One screen.</em></h2>
+                <p>
+                  Two shows start at the same time? Watch both. Add up to four
+                  live channels and choose which one you want to hear.
+                </p>
+                <p class="note">
+                  Your provider plan must allow multiple streams.
+                </p>
+                <a class="next" href="#catch-up">Explore Catch-up</a>
+              </div>
+            </section>
+            <section class="chapter" id="catch-up">
+              <div class="chapterText">
+                <div class="eyeline">Catch-up · TipTv Pro</div>
+                <h2>Missed the start?<br /><em>Go back in time.</em></h2>
+                <p>
+                  Restart the show that’s on or choose an earlier one in the
+                  guide. TipTv plays it from your provider’s archive. Change the
+                  speed from 0.5× to 2× to catch up at your pace.
+                </p>
+                <p class="note">
+                  Available on channels with catch-up. Your provider sets how
+                  far back you can go.
+                </p>
+                <a class="next" href="#picture">Explore Picture in Picture</a>
+              </div>
+            </section>
+            <section class="chapter" id="picture">
+              <div class="chapterText">
+                <div class="eyeline">Picture in Picture · TipTv Pro</div>
+                <h2>Switch apps.<br /><em>Keep watching.</em></h2>
+                <p>
+                  Reply to a message or check your calendar while the picture
+                  stays in view. Move it to another corner to see what’s
+                  underneath.
+                </p>
+                <a class="cta" href="#pro">Compare Pro plans</a>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="wrap stickyStage" inert="">
+          <div id="exhibit">
+            <div class="deck">
+              <div class="pane" id="show-features">
+                <div class="glass">
+                  <div
+                    class="mosaic"
+                    role="group"
+                    aria-label="Multi-view audio demo"
+                  >
+                    <canvas
+                      id="views"
+                      width="960"
+                      height="540"
+                      aria-hidden="true"
+                    ></canvas>
+                    <button
+                      class="tile"
+                      data-index="0"
+                      aria-label="Play Sunset audio"
+                      aria-pressed="false"
+                    >
+                      <span
+                        ><svg
+                          aria-hidden="true"
+                          class="lucide lucide-volume-x"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z"
+                          ></path>
+                          <path d="m16.5 14.5 5-5"></path>
+                          <path d="m16.5 9.5 5 5"></path>
+                        </svg>
+                        <svg
+                          aria-hidden="true"
+                          class="lucide lucide-volume-2"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"
+                          ></path>
+                          <path d="M16 9a5 5 0 0 1 0 6"></path>
+                          <path d="M19.364 18.364a9 9 0 0 0 0-12.728"></path>
+                        </svg>
+                        Sunset</span
+                      ></button
+                    ><button
+                      class="tile"
+                      data-index="1"
+                      aria-label="Play Orbit audio"
+                      aria-pressed="false"
+                    >
+                      <span
+                        ><svg
+                          aria-hidden="true"
+                          class="lucide lucide-volume-x"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z"
+                          ></path>
+                          <path d="m16.5 14.5 5-5"></path>
+                          <path d="m16.5 9.5 5 5"></path>
+                        </svg>
+                        <svg
+                          aria-hidden="true"
+                          class="lucide lucide-volume-2"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"
+                          ></path>
+                          <path d="M16 9a5 5 0 0 1 0 6"></path>
+                          <path d="M19.364 18.364a9 9 0 0 0 0-12.728"></path>
+                        </svg>
+                        Orbit</span
+                      ></button
+                    ><button
+                      class="tile"
+                      data-index="2"
+                      aria-label="Play Aurora audio"
+                      aria-pressed="false"
+                    >
+                      <span
+                        ><svg
+                          aria-hidden="true"
+                          class="lucide lucide-volume-x"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z"
+                          ></path>
+                          <path d="m16.5 14.5 5-5"></path>
+                          <path d="m16.5 9.5 5 5"></path>
+                        </svg>
+                        <svg
+                          aria-hidden="true"
+                          class="lucide lucide-volume-2"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"
+                          ></path>
+                          <path d="M16 9a5 5 0 0 1 0 6"></path>
+                          <path d="M19.364 18.364a9 9 0 0 0 0-12.728"></path>
+                        </svg>
+                        Aurora</span
+                      ></button
+                    ><button
+                      class="tile"
+                      data-index="3"
+                      aria-label="Play Pulse audio"
+                      aria-pressed="false"
+                    >
+                      <span
+                        ><svg
+                          aria-hidden="true"
+                          class="lucide lucide-volume-x"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z"
+                          ></path>
+                          <path d="m16.5 14.5 5-5"></path>
+                          <path d="m16.5 9.5 5 5"></path>
+                        </svg>
+                        <svg
+                          aria-hidden="true"
+                          class="lucide lucide-volume-2"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"
+                          ></path>
+                          <path d="M16 9a5 5 0 0 1 0 6"></path>
+                          <path d="M19.364 18.364a9 9 0 0 0 0-12.728"></path>
+                        </svg>
+                        Pulse</span
+                      >
+                    </button>
+                  </div>
+                </div>
+                <div class="caption">
+                  <span id="nowSound" aria-live="polite"
+                    >Tap a tile to try its sound.</span
+                  >
+                </div>
+              </div>
+              <div class="pane" id="show-catch-up" inert="">
+                <div class="glass">
+                  <div class="scene" data-view="1">
+                    <span class="clock"
+                      ><svg
+                        aria-hidden="true"
+                        class="lucide lucide-clock-3"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M12 6v6h4"></path>
+                      </svg>
+                      <span id="moment">8:00 PM</span></span
+                    >
+                    <div class="scrubInfo">
+                      <strong id="phase" aria-live="polite"
+                        >From the beginning</strong
+                      >
+                      <div class="ticks"></div>
+                      <div class="timestamps">
+                        <span>Earlier</span><span>8:00 PM</span
+                        ><span>Live</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="caption">
+                  <div
+                    class="choices"
+                    role="group"
+                    aria-label="Catch-up example"
+                  >
+                    <button aria-pressed="false">
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-history"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"
+                        ></path>
+                        <path d="M3 3v5h5"></path>
+                        <path d="M12 7v5l4 2"></path>
+                      </svg>
+                      Earlier show</button
+                    ><button aria-pressed="true">
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-rotate-ccw"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"
+                        ></path>
+                        <path d="M3 3v5h5"></path>
+                      </svg>
+                      From start</button
+                    ><button aria-pressed="false">
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-radio"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M16.247 7.761a6 6 0 0 1 0 8.478"></path>
+                        <path d="M19.075 4.933a10 10 0 0 1 0 14.134"></path>
+                        <path d="M4.925 19.067a10 10 0 0 1 0-14.134"></path>
+                        <path d="M7.753 16.239a6 6 0 0 1 0-8.478"></path>
+                        <circle cx="12" cy="12" r="2"></circle>
+                      </svg>
+                      Go live
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="pane" id="show-picture" inert="">
+                <div class="glass">
+                  <div class="pip-sample">
+                    <div class="chatHeader"><span>M</span>Maya</div>
+                    <div class="texts">
+                      <span>What time are we meeting?</span
+                      ><span>Eight works for me.</span
+                      ><span>See you then!</span>
+                    </div>
+                    <button
+                      class="miniature"
+                      aria-label="Move floating picture to the opposite corner"
+                    >
+                      <canvas
+                        id="orbit"
+                        width="640"
+                        height="360"
+                        aria-hidden="true"
+                      ></canvas
+                      ><svg
+                        aria-hidden="true"
+                        class="lucide lucide-move"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M12 2v20"></path>
+                        <path d="m15 19-3 3-3-3"></path>
+                        <path d="m19 9 3 3-3 3"></path>
+                        <path d="M2 12h20"></path>
+                        <path d="m5 9-3 3 3 3"></path>
+                        <path d="m9 5 3-3 3 3"></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="caption">
+                  <span>Drag the picture or tap it to move it.</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="rail"
+              role="navigation"
+              aria-label="Interactive features"
+            >
+              <a href="#features" aria-current="step">Multi-view</a
+              ><a href="#catch-up">Catch-up</a
+              ><a href="#picture">Picture in Picture</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wrap more">
+        <div class="extras">
+          <div>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-users"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+              <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+            </svg>
+            <h3>Make room for everyone</h3>
+            <p>
+              Give each person a profile with their own favorites and recently
+              watched channels. Kids profiles keep locked channels out of sight.
+            </p>
+          </div>
+          <div>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-clapperboard"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m12.296 3.464 3.02 3.956"></path>
+              <path
+                d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"
+              ></path>
+              <path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <path d="m6.18 5.276 3.1 3.899"></path>
+            </svg>
+            <h3>Pick up mid-episode</h3>
+            <p>
+              Pause an Xtream movie or episode and come back later. TipTv
+              remembers your place on that device.
+            </p>
+          </div>
+          <div>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-layers"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+              ></path>
+              <path
+                d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"
+              ></path>
+              <path
+                d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"
+              ></path>
+            </svg>
+            <h3>Bring every playlist</h3>
+            <p>
+              Keep all your M3U and Xtream playlists in one ad-free player. Sync
+              your setup across devices with iCloud.
+            </p>
+          </div>
+        </div>
+      </div>
+      <section class="wrap" id="inside">
+        <small>Inside TipTv</small>
+        <h2>Your guide, <em>made personal.</em></h2>
+        <div class="tour">
+          <div class="tabs">
+            <button data-slide="1" aria-pressed="true">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-calendar-days"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M8 2v3"></path>
+                <path d="M16 2v3"></path>
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <path d="M3 9h18"></path>
+                <path d="M8 13h.01"></path>
+                <path d="M12 13h.01"></path>
+                <path d="M16 13h.01"></path>
+                <path d="M8 17h.01"></path>
+                <path d="M12 17h.01"></path>
+                <path d="M16 17h.01"></path>
+              </svg>
+              <span
+                ><strong>Find a show before it starts</strong>Search your XMLTV
+                guide by program name. Set a reminder and TipTv alerts you when
+                it starts.</span
+              ></button
+            ><button data-slide="2" aria-pressed="false">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-list-video"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 5H3"></path>
+                <path d="M10 12H3"></path>
+                <path d="M10 19H3"></path>
+                <path
+                  d="M15 12.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997a1 1 0 0 1-1.517-.86z"
+                ></path>
+              </svg>
+              <span
+                ><strong>Skip the channels you never watch</strong>Search by
+                name or number, reorder your list, save favorites and hide the
+                channels you skip.</span
+              ></button
+            ><button data-slide="3" aria-pressed="false">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-captions"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect width="18" height="14" x="3" y="5" rx="2" ry="2"></rect>
+                <path d="M7 15h4m4 0h2M7 11h2m4 0h4"></path>
+              </svg>
+              <span
+                ><strong>Choose what you hear and read</strong>Switch audio
+                tracks or turn on subtitles when the stream offers them. Fit the
+                picture to your screen or fill it.</span
+              ></button
+            ><button data-slide="4" aria-pressed="false">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-cloud"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9"
+                ></path>
+              </svg>
+              <span
+                ><strong>Take your setup with you</strong>With Pro, sync
+                playlists, favorites and channel settings through your own
+                iCloud. Add a favorite on iPhone and find it on Apple TV.</span
+              ></button
+            ><button data-slide="5" aria-pressed="false">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-users"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+              </svg>
+              <span
+                ><strong>Keep your history separate</strong>Each profile has its
+                own favorites and recently watched channels. Kids profiles hide
+                locked channels and need a PIN to exit.</span
+              >
+            </button>
+          </div>
+          <div class="shot">
+            <img
+              id="screen"
+              loading="lazy"
+              src="1.webp"
+              alt="TipTv TV guide on iPhone"
+            />
+          </div>
+        </div>
+
+        <div class="native">
+          <div>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-smartphone"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="6" y="2" width="12" height="20" rx="2" ry="2"></rect>
+              <path d="M12 18h.01"></path>
+            </svg>
+            <h3>iPhone &amp; iPad</h3>
+            <p>
+              Swipe up or down to change channels. Jump back to your last
+              channel from the Channels screen.
+            </p>
+          </div>
+          <div>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-laptop"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"
+              ></path>
+              <path d="M20.054 15.987H3.946"></path>
+            </svg>
+            <h3>Mac</h3>
+            <p>
+              Type a channel number to change channels. Press ⌘G to see the
+              schedule or ⌘L to jump back to live TV.
+            </p>
+          </div>
+          <div>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-tv-minimal"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 21h10"></path>
+              <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+            </svg>
+            <h3>Apple TV</h3>
+            <p>
+              Match the frame rate and dynamic range of your stream. TipTv
+              reconnects automatically if playback drops.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap" id="languages">
+        <small>Multilingual IPTV player</small>
+        <h2>TipTv speaks <em>16 languages.</em></h2>
+        <p>
+          Keep your device in one language and use TipTv in another. Choose a
+          language below to preview the app’s menus.
+        </p>
+        <div class="languageZone">
+          <div id="menuSample" lang="en" aria-live="polite" aria-atomic="true">
+            <div>
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-list-video"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 5H3"></path>
+                <path d="M10 12H3"></path>
+                <path d="M10 19H3"></path>
+                <path
+                  d="M15 12.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997a1 1 0 0 1-1.517-.86z"
+                ></path>
+              </svg>
+              <b>Channels</b>
+            </div>
+            <div>
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-heart"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"
+                ></path>
+              </svg>
+              <b>Favorites</b>
+            </div>
+            <div>
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-calendar-days"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M8 2v3"></path>
+                <path d="M16 2v3"></path>
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <path d="M3 9h18"></path>
+                <path d="M8 13h.01"></path>
+                <path d="M12 13h.01"></path>
+                <path d="M16 13h.01"></path>
+                <path d="M8 17h.01"></path>
+                <path d="M12 17h.01"></path>
+                <path d="M16 17h.01"></path>
+              </svg>
+              <b>Guide</b>
+            </div>
+            <div>
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-settings"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+                ></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <b>Settings</b>
+            </div>
+          </div>
+          <div
+            class="languages"
+            role="group"
+            aria-label="Preview an app language"
+          >
+            <button
+              type="button"
+              data-lang="en"
+              data-words="Channels|Favorites|Guide|Settings"
+              aria-pressed="true"
+              aria-controls="menuSample"
+            >
+              <b lang="en" dir="auto">English</b></button
+            ><button
+              type="button"
+              data-lang="ar"
+              data-words="القنوات|المفضلة|الدليل|الإعدادات"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="ar" dir="auto">العربية</b><span>Arabic</span></button
+            ><button
+              type="button"
+              data-lang="zh-Hans"
+              data-words="频道|收藏|节目指南|设置"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="zh-Hans" dir="auto">简体中文</b
+              ><span>Chinese (Simplified)</span></button
+            ><button
+              type="button"
+              data-lang="zh-Hant"
+              data-words="頻道|我的最愛|節目指南|設定"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="zh-Hant" dir="auto">繁體中文</b
+              ><span>Chinese (Traditional)</span></button
+            ><button
+              type="button"
+              data-lang="nl"
+              data-words="Zenders|Favorieten|Gids|Instellingen"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="nl" dir="auto">Nederlands</b><span>Dutch</span></button
+            ><button
+              type="button"
+              data-lang="fr"
+              data-words="Chaînes|Favoris|Guide|Réglages"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="fr" dir="auto">Français</b><span>French</span></button
+            ><button
+              type="button"
+              data-lang="de"
+              data-words="Sender|Favoriten|Programm|Einstellungen"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="de" dir="auto">Deutsch</b><span>German</span></button
+            ><button
+              type="button"
+              data-lang="he"
+              data-words="ערוצים|מועדפים|מדריך|הגדרות"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="he" dir="auto">עברית</b><span>Hebrew</span></button
+            ><button
+              type="button"
+              data-lang="it"
+              data-words="Canali|Preferiti|Guida|Impostazioni"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="it" dir="auto">Italiano</b><span>Italian</span></button
+            ><button
+              type="button"
+              data-lang="ja"
+              data-words="チャンネル|お気に入り|ガイド|設定"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="ja" dir="auto">日本語</b><span>Japanese</span></button
+            ><button
+              type="button"
+              data-lang="ko"
+              data-words="채널|즐겨찾기|편성표|설정"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="ko" dir="auto">한국어</b><span>Korean</span></button
+            ><button
+              type="button"
+              data-lang="pl"
+              data-words="Kanały|Ulubione|Przewodnik|Ustawienia"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="pl" dir="auto">Polski</b><span>Polish</span></button
+            ><button
+              type="button"
+              data-lang="pt-BR"
+              data-words="Canais|Favoritos|Guia|Ajustes"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="pt-BR" dir="auto">Português (Brasil)</b
+              ><span>Portuguese (Brazil)</span></button
+            ><button
+              type="button"
+              data-lang="ru"
+              data-words="Каналы|Избранное|Программа|Настройки"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="ru" dir="auto">Русский</b><span>Russian</span></button
+            ><button
+              type="button"
+              data-lang="es"
+              data-words="Canales|Favoritos|Guía|Ajustes"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="es" dir="auto">Español</b><span>Spanish</span></button
+            ><button
+              type="button"
+              data-lang="tr"
+              data-words="Kanallar|Favoriler|Rehber|Ayarlar"
+              aria-pressed="false"
+              aria-controls="menuSample"
+            >
+              <b lang="tr" dir="auto">Türkçe</b><span>Turkish</span>
+            </button>
+          </div>
+        </div>
+        <p class="note">
+          In TipTv, open <strong>Settings › Language</strong> and restart the
+          app. Audio and subtitle options depend on your stream.
+        </p>
+      </section>
+      <section class="wrap" id="setup">
+        <small>How it works</small>
+        <h2>Start with <em>your playlist.</em></h2>
+        <p>
+          TipTv is an IPTV player for iPhone, iPad, Mac and Apple TV. Connect
+          your TV provider to put live channels, your TV guide and reminders in
+          one place.
+        </p>
+        <div class="grid">
+          <article>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-link"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13"
+              ></path>
+              <path
+                d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11"
+              ></path>
+              <path d="m9 15 6-6"></path>
+            </svg>
+            <h3>Get your login or link</h3>
+            Use the M3U or M3U8 link or Xtream Codes login from your TV
+            provider.
+          </article>
+          <article>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-list-plus"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M16 5H3"></path>
+              <path d="M11 12H3"></path>
+              <path d="M16 19H3"></path>
+              <path d="M18 9v6"></path>
+              <path d="M21 12h-6"></path>
+            </svg>
+            <h3>Add it to TipTv</h3>
+            Choose Add playlist and enter your details. No TipTv account needed.
+            You can also try the built-in demo.
+          </article>
+          <article>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-tv"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m17 2-5 5-5-5"></path>
+              <rect width="20" height="15" x="2" y="7" rx="2"></rect>
+            </svg>
+            <h3>Choose what to watch</h3>
+            Browse the guide, select a channel and save it to Favorites for next
+            time.
+          </article>
+        </div>
+        <p>
+          TipTv is a player only. It doesn't include any channels, streams or
+          playlists. Use it with content you have the right to watch.
+        </p>
+        <div class="help-links">
+          <a href="playlist-setup.html"
+            >Set up M3U, Xtream Codes and the TV guide
+            <span aria-hidden="true">↗</span></a
+          >
+          <a href="catch-up-and-multi-view.html"
+            >How catch-up and multi-view work
+            <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+      <section class="wrap" id="pro">
+        <small>Plans and pricing</small>
+        <h2>One Pro plan. <em>Every screen.</em></h2>
+        <p>
+          Unlock Pro on iPhone, iPad, Mac and Apple TV with the same Apple ID.
+        </p>
+        <div class="compare">
+          <article>
+            <h3>Start free</h3>
+            <ul>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                One personal playlist plus demo mode
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Live playback, guide search and reminders
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Favorites, profiles, kids mode and PIN controls
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                All 16 languages, light and dark themes
+              </li>
+            </ul>
+          </article>
+          <article>
+            <h3>Everything in Free, plus</h3>
+            <ul>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Four-channel multi-view and Picture in Picture
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Catch-up and start-over on supported channels
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Xtream movies and series with resume
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Unlimited playlists, iCloud sync and no app ads
+              </li>
+            </ul>
+          </article>
+        </div>
+        <div class="grid">
+          <article class="plan Monthly">
+            <h3>Monthly</h3>
+            <div class="cost"><b>$2.99</b> / month</div>
+            <p><strong>7-day free trial</strong>Pay month to month.</p>
+            <button class="cta" data-get="Monthly">Choose monthly</button>
+          </article>
+          <article class="plan Yearly">
+            <h3>Yearly</h3>
+            <div class="cost"><b>$19.99</b> / year</div>
+            <p>
+              <strong>14-day free trial</strong>Save 44% vs. 12 monthly
+              payments.
+            </p>
+            <button class="cta" data-get="Yearly">Choose yearly</button>
+          </article>
+          <article class="plan Lifetime">
+            <h3>Lifetime</h3>
+            <div class="cost"><b>$49.99</b></div>
+            <p><strong>Pay once</strong>Keep Pro with no renewals.</p>
+            <button class="cta" data-get="Lifetime">Choose lifetime</button>
+          </article>
+        </div>
+        <p>
+          US prices. Local App Store prices may vary. <br />On Free, ads appear
+          only on iPhone and iPad, never in kids profiles.
+        </p>
+      </section>
+      <section class="wrap" id="faq">
+        <div class="faq-heading">
+          <small>FAQ</small>
+          <h2>Common <em>questions.</em></h2>
+        </div>
+        <details>
+          <summary>Does TipTv include channels?</summary>
+          <p>
+            TipTv is a player only. It doesn't include any channels, streams or
+            playlists. Use it with content you have the right to watch. You can
+            explore the controls with public test streams in demo mode.
+          </p>
+        </details>
+        <details>
+          <summary>What are M3U and Xtream Codes?</summary>
+          <p>
+            An M3U link points to a list of streams. Xtream Codes lets you sign
+            in with the server address and credentials from your TV provider.
+            TipTv accepts either format.
+          </p>
+        </details>
+        <details>
+          <summary>Can I watch programs that aired earlier?</summary>
+          <p>
+            Yes, with TipTv Pro and a provider that offers catch-up. Choose an
+            earlier program in the guide or restart the current one. The
+            recordings stay with your provider, who sets the archive window for
+            each channel.
+          </p>
+        </details>
+        <details>
+          <summary>How can I watch multiple channels on one screen?</summary>
+          <p>
+            With Pro, open Multi-view and add up to four channels. Select a tile
+            to hear its sound. You can replace a channel or open it full screen.
+            Your plan with your TV provider must allow enough simultaneous
+            streams.
+          </p>
+        </details>
+        <details>
+          <summary>Can I return to what I was watching?</summary>
+          <p>
+            Each profile keeps its own recently watched channels. On iPhone,
+            iPad and Mac you can jump back to your last channel. TipTv Pro also
+            remembers where you paused a movie or episode from an Xtream account
+            on that device.
+          </p>
+        </details>
+        <details>
+          <summary>Which languages does TipTv support?</summary>
+          <p>
+            The TipTv interface is available in English, Arabic, Chinese
+            (Simplified), Chinese (Traditional), Dutch, French, German, Hebrew,
+            Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian,
+            Spanish and Turkish. You can choose a different language from the
+            one your device uses.
+          </p>
+        </details>
+        <details>
+          <summary>Which devices can I use?</summary>
+          <p>
+            TipTv runs on iPhone with iOS 18 or later, iPad with iPadOS 18 or
+            later, Mac with macOS 15 or later and Apple TV with tvOS 18 or
+            later.
+          </p>
+        </details>
+        <details>
+          <summary>Does one Pro purchase cover all my devices?</summary>
+          <p>
+            Yes. Use the same Apple ID on all four devices. If Pro is missing,
+            open the TipTv Pro screen and choose Restore Purchases.
+          </p>
+        </details>
+        <details>
+          <summary>How do I cancel my subscription?</summary>
+          <p>
+            On iPhone or iPad, open Settings, tap your name, choose
+            Subscriptions, then TipTv and Cancel Subscription.
+          </p>
+        </details>
+        <details>
+          <summary>Why won’t my playlist load?</summary>
+          <p>
+            Check your internet connection and re-enter the playlist link or
+            login exactly as supplied. Ask your provider to confirm that your
+            access is active.
+          </p>
+        </details>
+        <details>
+          <summary>Why is my TV guide empty?</summary>
+          <p>
+            Add the XMLTV guide link from your provider in Settings. Check that
+            the guide matches your playlist.
+          </p>
+        </details>
+        <details>
+          <summary>Where does TipTv store my data?</summary>
+          <p>
+            TipTv needs no app account and has no analytics of its own. Your
+            settings stay on your device unless you enable iCloud sync.
+            Passwords in playlist addresses go into the system Keychain. The
+            free iPhone and iPad app uses AdMob outside kids profiles.
+          </p>
+        </details>
+      </section>
+      <section class="wrap" id="support">
+        <small>Support</small>
+        <h2>Need <em>a hand?</em></h2>
+        <p>
+          For technical issues, open Settings › About › Send diagnostics in
+          TipTv. The optional report hides passwords and tokens. Email it with a
+          short description of the problem.
+        </p>
+        <a class="cta" href="mailto:support@tiptv.pro"
+          ><svg
+            aria-hidden="true"
+            class="lucide lucide-mail"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+          </svg>
+          support@tiptv.pro</a
+        >
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>
+        TipTv is a player only. It doesn't include any channels, streams or
+        playlists. Use it with content you have the right to watch.
+      </p>
+      <a class="brand" href="#home"
+        ><img width="44" height="44" src="icon.png" alt="" />TipTv</a
+      ><a href="#support">Support</a
+      ><a href="mailto:support@tiptv.pro">support@tiptv.pro</a
+      ><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a
+      ><a href="analytics.html">Website analytics</a
+      ><button hidden="" id="prefs">Analytics settings</button>
+      <p>
+        © 2026 TipTv. Apple, the Apple logo, iPhone, iPad, Mac and Apple TV are
+        trademarks of Apple Inc., registered in the U.S. and other countries.
+      </p>
+    </footer>
+    <dialog>
+      <button id="close" aria-label="Close">
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-x"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg></button
+      ><img width="70" height="70" src="icon.png" alt="" />
+      <h2>Coming soon</h2>
+      <p id="message"></p>
+      <a class="open-demo" href="#features">Explore multi-view</a
+      ><button class="cta" id="done">Got it</button>
+    </dialog>
+    <script defer src="analytics.js"></script>
+  </body>
+</html>

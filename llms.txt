@@ -1,0 +1,18 @@
+# TipTv
+
+> TipTv is an IPTV player for iPhone, iPad, Mac and Apple TV. It uses the viewer’s own M3U, M3U8 or Xtream Codes provider details. TipTv does not provide TV channels, playlists or a TV subscription.
+
+## Product and help
+
+- [TipTv overview](https://tiptv.pro/): Supported Apple devices, 16 interface languages, features and availability.
+- [Playlist setup](https://tiptv.pro/playlist-setup.html): M3U, Xtream Codes, XMLTV and troubleshooting.
+- [Catch-up and multi-view](https://tiptv.pro/catch-up-and-multi-view.html): Provider archives, concurrent streams and Picture in Picture.
+- [Free and Pro plans](https://tiptv.pro/#pro): US prices, trial periods and features.
+- [Common questions](https://tiptv.pro/#faq): Compatibility, data, playlists and purchases.
+- [Technical support](https://tiptv.pro/#support): support@tiptv.pro.
+
+## Optional
+
+- [App privacy](https://tiptv.pro/privacy.html)
+- [Terms of use](https://tiptv.pro/terms.html)
+- [Website analytics](https://tiptv.pro/analytics.html)

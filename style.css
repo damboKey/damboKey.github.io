@@ -1,4 +1,62 @@
-body{font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;max-width:720px;margin:0 auto;padding:32px 20px;color:#1c1c1e;background:#fff}
-h1{font-size:30px;margin:.2em 0}h2{font-size:20px;margin-top:1.6em}a{color:#5b3ce8}nav a{margin-right:16px}
-em{color:#666}footer{margin-top:48px;color:#888;font-size:14px}
-@media(prefers-color-scheme:dark){body{background:#0c0a24;color:#eee}a{color:#b9a6ff}em,footer{color:#aaa}}
+@import url(components.css);
+@import url(main.css);
+body {
+  max-width: 800px;
+  margin: auto;
+  padding: 36px 6%;
+  box-sizing: content-box;
+}
+nav {
+  display: flex;
+  position: static;
+  background: none;
+  padding: 0;
+  flex-direction: row;
+  gap: 20px;
+  border: none;
+}
+a,
+nav a {
+  color: var(--purple);
+  text-decoration: underline;
+}
+h1 {
+  font-size: clamp(35px, 6vw, 52px);
+  margin: 56px 0 24px;
+}
+h2 {
+  font-size: 26px;
+  margin: 36px 0 12px;
+}
+li {
+  margin: 10px 0;
+}
+p {
+  margin: 18px 0;
+}
+
+body {
+  overflow-wrap: anywhere;
+}
+nav {
+  flex-wrap: wrap;
+}
+em {
+  font: inherit;
+  font-style: italic;
+  color: var(--sub);
+  letter-spacing: inherit;
+}
+h1,
+h2 {
+  letter-spacing: -0.038em;
+}
+footer {
+  border-top: 1px solid var(--line);
+  margin-top: 42px;
+}
+footer a,
+button {
+  color: var(--purple);
+  text-decoration: underline;
+}

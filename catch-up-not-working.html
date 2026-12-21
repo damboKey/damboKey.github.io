@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Catch-up or archive not working in your IPTV player on Apple TV, iPhone or Mac | TipTv</title>
+    <link rel="canonical" href="https://tiptv.pro/catch-up-not-working.html" />
+    <meta name="description" content="Replays that won’t play, start at the wrong time or are missing from the guide? Learn why IPTV catch-up fails and how to fix it with your own playlist in TipTv." />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+    <meta property="og:site_name" content="TipTv" />
+    <meta property="og:url" content="https://tiptv.pro/catch-up-not-working.html" />
+    <meta property="og:image" content="https://tiptv.pro/social.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="icon.png" />
+    <meta property="og:title" content="Catch-up or archive not working in your IPTV player on Apple TV, iPhone or Mac" />
+    <meta property="og:description" content="Replays that won’t play, start at the wrong time or are missing from the guide? Learn why IPTV catch-up fails and how to fix it with your own playlist in TipTv." />
+    <meta property="og:type" content="article" />
+    <link rel="stylesheet" href="components.css" />
+    <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="guides.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://tiptv.pro/catch-up-not-working.html#article",
+      "headline": "Catch-up or archive not working in your IPTV player on Apple TV, iPhone or Mac",
+      "description": "Replays that won’t play, start at the wrong time or are missing from the guide? Learn why IPTV catch-up fails and how to fix it with your own playlist in TipTv.",
+      "inLanguage": "en",
+      "url": "https://tiptv.pro/catch-up-not-working.html",
+      "mainEntityOfPage": "https://tiptv.pro/catch-up-not-working.html",
+      "image": "https://tiptv.pro/3.webp",
+      "about": {
+        "@type": "SoftwareApplication",
+        "@id": "https://tiptv.pro/#app",
+        "name": "TipTv: IPTV Player",
+        "url": "https://tiptv.pro/"
+      },
+      "isPartOf": {
+        "@id": "https://tiptv.pro/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tiptv.pro/catch-up-not-working.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why won’t the archive play at all?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your provider stores replays at addresses in its own archive format, and the playlist has to say which one. TipTv reads the catch-up tags that other popular players use: default, append, shift or timeshift, Flussonic and Xtream Codes, plus catchup-source templates. If a channel has no tag, TipTv tries the common Flussonic-style address. Ask your provider for a playlist that includes catch-up tags, or sign in with Xtream Codes, where TipTv builds the archive address for you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the replay start at the wrong time or play the wrong show?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The TV guide and the archive server may use different time zones. The playlist can correct both: tvg-shift moves the guide, and catchup-correction moves the archive request. TipTv applies both. If replays are consistently off by the same number of hours, ask your provider for a playlist with these values set."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is start-over or replay missing for a channel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The channel needs an archive. TipTv reads the archive length from catchup-days, tvg-rec or timeshift. A channel tagged for catch-up without a length gets 7 days. The guide entry must also match the channel, usually through the same tvg-id in the playlist and the XMLTV guide. Shows older than the archive window can’t be replayed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does catch-up work in another app but not here?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Players read different subsets of playlist tags. Compare which catch-up type the other app uses and check that your TipTv playlist has the same tags. Some providers also require a specific User-Agent or Referer. TipTv reads them from #EXTVLCOPT, #EXTHTTP or the stream link."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need TipTv Pro for catch-up?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Catch-up and start-over are part of TipTv Pro. Live TV, the guide and reminders are free."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TipTv",
+          "item": "https://tiptv.pro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Fix IPTV catch-up",
+          "item": "https://tiptv.pro/catch-up-not-working.html"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <script defer src="analytics.js"></script>
+  </head>
+  <body>
+    <header class="wrap">
+      <a class="brand" href="./"
+        ><img alt="" width="44" height="44" src="icon.png" />TipTv</a
+      ><a href="./#pro" class="cta">Explore TipTv Pro</a>
+    </header>
+    <main class="reading wrap">
+      <div class="copy">
+        <div class="eyeline">
+          <a href="./">TipTv</a> <span aria-hidden="true"> / </span> Fix IPTV
+          catch-up
+        </div>
+        <h1>Catch-up not working? <em>Here’s why.</em></h1>
+        <p class="lead">
+          Replays that won’t play, start at the wrong time or are missing from
+          the guide usually come from how the playlist describes your
+          provider’s archive. Here is how to find the cause and fix it on Apple
+          TV, iPhone, iPad or Mac.
+        </p>
+        <h2>Why won’t the archive play at all?</h2>
+        <p>
+          Your provider stores replays at addresses in its own archive format,
+          and the playlist has to say which one. TipTv reads the catch-up tags
+          that other popular players use: <code>default</code>,
+          <code>append</code>, <code>shift</code> or <code>timeshift</code>,
+          <code>flussonic</code> and <code>xc</code> (Xtream Codes), plus
+          <code>catchup-source</code> templates.
+        </p>
+        <p>
+          If a channel has no tag, TipTv tries the common Flussonic-style
+          address. Ask your provider for a playlist that includes catch-up tags,
+          or sign in with Xtream Codes, where TipTv builds the archive address
+          for you.
+        </p>
+        <h2>Why does the replay start at the wrong time or play the wrong show?</h2>
+        <p>
+          The TV guide and the archive server may use different time zones. The
+          playlist can correct both: <code>tvg-shift</code> moves the guide, and
+          <code>catchup-correction</code> moves the archive request. TipTv
+          applies both.
+        </p>
+        <p class="tip">
+          If replays are always off by the same number of hours, ask your
+          provider for a playlist with these values set.
+        </p>
+        <h2>Why is start-over or replay missing for a channel?</h2>
+        <ul>
+          <li>
+            The channel needs an archive. TipTv reads its length from
+            <code>catchup-days</code>, <code>tvg-rec</code> or
+            <code>timeshift</code>. A channel tagged for catch-up without a
+            length gets 7 days.
+          </li>
+          <li>
+            The guide entry must match the channel, usually through the same
+            <code>tvg-id</code> in the playlist and the XMLTV guide.
+          </li>
+          <li>Shows older than the archive window can’t be replayed.</li>
+        </ul>
+        <h2>Why does catch-up work in another app but not here?</h2>
+        <p>
+          Players read different sets of playlist tags. Check which catch-up
+          type the other app uses and make sure your TipTv playlist has the same
+          tags. Some providers also require a specific User-Agent or Referer.
+          TipTv reads them from <code>#EXTVLCOPT</code>,
+          <code>#EXTHTTP</code> or the stream link.
+        </p>
+        <h2>Do I need TipTv Pro for catch-up?</h2>
+        <p>Yes. Catch-up and start-over are part of TipTv Pro. Live TV, the guide and reminders are free.</p>
+        <h2>Still stuck?</h2>
+        <p>
+          In TipTv, open <strong>Settings › About › Send diagnostics</strong>.
+          The report hides passwords and tokens. Email it to
+          <a href="mailto:support@tiptv.pro">support@tiptv.pro</a> with the
+          channel name and the time of the show you tried.
+        </p>
+        <div class="morehelp">
+          <h2>Explore TipTv</h2>
+          <a class="cta" href="./#pro">Compare Free and Pro</a>
+          <p>
+            <a href="catch-up-and-multi-view.html"
+              >How catch-up and multi-view work
+              <span aria-hidden="true">↗</span></a
+            >
+          </p>
+          <p>
+            <a href="playlist-setup.html"
+              >How to set up a playlist and TV guide
+              <span aria-hidden="true">↗</span></a
+            >
+          </p>
+        </div>
+      </div>
+      <figure>
+        <img
+          src="3.webp"
+          width="690"
+          height="1500"
+          alt="The TipTv player with a channel’s earlier programs in the guide"
+        />
+      </figure>
+    </main>
+    <footer class="wrap">
+      <p>
+        TipTv is a player for your own playlists. It does not include channels
+        or a TV service.
+      </p>
+      <a href="./">TipTv home</a><a href="./#support">Support</a
+      ><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a
+      ><a href="analytics.html">Website analytics</a
+      ><button hidden id="prefs">Analytics settings</button>
+    </footer>
+    <script defer src="email-links.js"></script>
+  </body>
+</html>

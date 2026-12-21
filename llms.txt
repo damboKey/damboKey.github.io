@@ -2,11 +2,23 @@
 
 > TipTv is an IPTV player for iPhone, iPad, Mac and Apple TV. It uses the viewer’s own M3U, M3U8 or Xtream Codes provider details. TipTv does not provide TV channels, playlists or a TV subscription.
 
+## Why TipTv
+
+- One Pro purchase with the same Apple ID covers iPhone, iPad, Mac and Apple TV, with no extra fee per device.
+- A Mac app with keyboard control: type a channel number, ⌘G for the guide, ⌘L for live TV.
+- No account, no analytics of its own, and playlist passwords in the system Keychain. Sync uses the viewer’s own iCloud.
+- Never interrupts to sell Pro: the Pro screen opens only when the viewer taps a Pro feature or chooses to upgrade.
+- Kids profiles hide locked channels and need a PIN to exit.
+- Catch-up supports the archive formats providers commonly use: default, append, shift, Flussonic and Xtream Codes.
+- 16 interface languages, chosen separately from the device language.
+- Free plan: one personal playlist, live TV, guide search, reminders, profiles and kids mode. Free shows ads on iPhone and iPad, never in kids profiles.
+
 ## Product and help
 
 - [TipTv overview](https://tiptv.pro/): Supported Apple devices, 16 interface languages, features and availability.
 - [Playlist setup](https://tiptv.pro/playlist-setup.html): M3U, Xtream Codes, XMLTV and troubleshooting.
 - [Catch-up and multi-view](https://tiptv.pro/catch-up-and-multi-view.html): Provider archives, concurrent streams and Picture in Picture.
+- [Fix IPTV catch-up](https://tiptv.pro/catch-up-not-working.html): Why replays fail, start at the wrong time or are missing, and which playlist tags fix it (catchup, catchup-source, catchup-days, tvg-shift, catchup-correction).
 - [Free and Pro plans](https://tiptv.pro/#pro): US prices, trial periods and features.
 - [Common questions](https://tiptv.pro/#faq): Compatibility, data, playlists and purchases.
 - [Technical support](https://tiptv.pro/#support): support@tiptv.pro.

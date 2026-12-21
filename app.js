@@ -241,6 +241,9 @@ function refresh(force = false) {
   }
   const scene = left ? -1 : progress < 0.56 ? 0 : active + 1;
   if (scene !== 1 && current !== null) stopMix();
+  // Bring in the static tour backgrounds as the visitor leaves the hero.
+  if (progress > 0.04 && !stage.hasAttribute("data-loaded"))
+    stage.setAttribute("data-loaded", "");
   window.sceneMotion?.(scene, force);
   bar.classList.toggle("solid", sy > 28 || modal.open);
   stage.inert = entering < 0.8 || left;

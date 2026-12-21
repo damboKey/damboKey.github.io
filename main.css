@@ -1348,12 +1348,23 @@ footer p {
 }
 @media (max-width: 580px) {
   body:has(.privacy-choice:not([hidden])) .edge {
-    bottom: 136px;
+    bottom: max(144px, calc(var(--hero) - 100svh + 144px));
     text-shadow: 0 1px 5px #040416;
   }
   body:has(.privacy-choice:not([hidden])) .explore {
     background: #07071cc9;
     padding: 6px 12px;
     border-radius: 15px;
+  }
+}
+
+/* Hidden tour backgrounds load on the first scroll, before the screen comes into view. */
+.stickyStage:not([data-loaded]) :is(.mosaic, .scene, .miniature),
+.stickyStage:not([data-loaded]) .scene:before {
+  background-image: none;
+}
+@media (max-width: 580px) and (max-height: 700px) {
+  body:has(.privacy-choice:not([hidden])) .edge {
+    bottom: 18px;
   }
 }

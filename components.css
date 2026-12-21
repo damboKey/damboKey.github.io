@@ -560,3 +560,25 @@ aside button {
 #pro > p:last-child {
   font-size: 15px;
 }
+
+.why {
+  padding-top: 64px;
+  text-align: center;
+}
+.why small {
+  color: #b8a2ff;
+}
+.why h2 {
+  margin: 8px 0 0;
+}
+.why + .extras {
+  margin-top: 46px;
+  padding-top: 0;
+  border-top: none;
+  row-gap: 44px;
+}
+.planNote {
+  margin: 4px 0 14px;
+  color: #b8a2ff;
+  font-size: 15px;
+}

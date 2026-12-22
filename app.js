@@ -1,5 +1,5 @@
 // Turn on the App Store link once the app is approved.
-const storeLive = false;
+const storeLive = true;
 
 const $ = (s) => document.querySelector(s),
   all = (s) => document.querySelectorAll(s);

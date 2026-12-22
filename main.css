@@ -320,6 +320,11 @@ h1 em {
   margin: 0 0 30px;
   text-wrap: pretty;
 }
+.trial a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .trial {
   margin-top: 13px;
   color: #cecce0;
